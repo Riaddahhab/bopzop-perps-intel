@@ -1,0 +1,26 @@
+{
+  "name": "bopzop-perps-intel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Funding & basis monitor, asset pages, news and Solana deposit routes for Hyperliquid perps, driven by the CoinGecko API.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "audit:secrets": "python3 scripts/audit-secrets.py"
+  },
+  "dependencies": {
+    "tsx": "^4.19.2",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^5.1.2"
+  }
+}

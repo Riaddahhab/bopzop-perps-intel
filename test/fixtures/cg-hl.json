@@ -1,0 +1,194 @@
+{
+ "name": "Hyperliquid (Futures)",
+ "open_interest_btc": 102455.78,
+ "trade_volume_24h_btc": "163619.61",
+ "number_of_perpetual_pairs": 363,
+ "number_of_futures_pairs": 0,
+ "image": "https://coin-images.coingecko.com/markets/images/1208/small/Hyperliquid_logo.png?1706865217",
+ "year_established": 2023,
+ "country": "Cayman Islands",
+ "description": "Hyperliquid is a decentralized perpetual futures order book exchange on its own L1. ",
+ "url": "https://hyperfoundation.org/",
+ "tickers": [
+  {
+   "symbol": "BTC-USD",
+   "base": "BTC",
+   "target": "USDC",
+   "coin_id": "bitcoin",
+   "target_coin_id": "usd-coin",
+   "rwa_id": null,
+   "trade_url": "https://app.hyperliquid.xyz/trade/BTC",
+   "contract_type": "perpetual",
+   "last": 47503.0,
+   "h24_percentage_change": -0.118,
+   "index": 47651.4,
+   "index_basis_percentage": 0.312,
+   "bid_ask_spread": 2.1012376289634595e-05,
+   "funding_rate": 0.001,
+   "open_interest_usd": 1108460078.1499999,
+   "h24_volume": 65996.8016500001,
+   "converted_volume": {
+    "btc": "65487.78755019072",
+    "eth": "2173747.599729123",
+    "usd": "3117435431.583536"
+   },
+   "converted_last": {
+    "btc": "0.9973525903657059",
+    "eth": "33.10529917856055",
+    "usd": "47477.284228067"
+   },
+   "last_traded": 1796758262,
+   "expired_at": null
+  },
+  {
+   "symbol": "ETH-USD",
+   "base": "ETH",
+   "target": "USDC",
+   "coin_id": "ethereum",
+   "target_coin_id": "usd-coin",
+   "rwa_id": null,
+   "trade_url": "https://app.hyperliquid.xyz/trade/ETH",
+   "contract_type": "perpetual",
+   "last": 1439.1,
+   "h24_percentage_change": -1.12,
+   "index": 1436.4,
+   "index_basis_percentage": -0.188,
+   "bid_ask_spread": 6.977393245892856e-05,
+   "funding_rate": 0.001,
+   "open_interest_usd": 559638632.8789499,
+   "h24_volume": 499467.8829000001,
+   "converted_volume": {
+    "btc": "15094.60355927534",
+    "eth": "501037.8191611682",
+    "usd": "718553087.861263"
+   },
+   "converted_last": {
+    "btc": "0.03021472565512257",
+    "eth": "1.002922679575321",
+    "usd": "1438.320942521761"
+   },
+   "last_traded": 1796758262,
+   "expired_at": null
+  },
+  {
+   "symbol": "PAXG-USD",
+   "base": "PAXG",
+   "target": "USDC",
+   "coin_id": "pax-gold",
+   "target_coin_id": "usd-coin",
+   "rwa_id": "gold",
+   "trade_url": "https://app.hyperliquid.xyz/trade/PAXG",
+   "contract_type": "perpetual",
+   "last": 3746.7,
+   "h24_percentage_change": 0.211,
+   "index": 3747.625,
+   "index_basis_percentage": 0.025,
+   "bid_ask_spread": 2.667235676941989e-05,
+   "funding_rate": 0.001,
+   "open_interest_usd": 8748362.6175,
+   "h24_volume": 606.363,
+   "converted_volume": {
+    "btc": "47.80941047735569",
+    "eth": "1586.946133887427",
+    "usd": "2275886.172990673"
+   },
+   "converted_last": {
+    "btc": "0.07866410437915901",
+    "eth": "2.611111391539752",
+    "usd": "3744.671722150151"
+   },
+   "last_traded": 1796758262,
+   "expired_at": null
+  },
+  {
+   "symbol": "SOL-USD",
+   "base": "SOL",
+   "target": "USDC",
+   "coin_id": "solana",
+   "target_coin_id": "usd-coin",
+   "rwa_id": null,
+   "trade_url": "https://app.hyperliquid.xyz/trade/SOL",
+   "contract_type": "perpetual",
+   "last": 60.384,
+   "h24_percentage_change": 1.474,
+   "index": 60.185,
+   "index_basis_percentage": -0.33,
+   "bid_ask_spread": 1.6647799160912124e-05,
+   "funding_rate": 0.0,
+   "open_interest_usd": 127690836.14699996,
+   "h24_volume": 2806157.5500000017,
+   "converted_volume": {
+    "btc": "3514.522558926774",
+    "eth": "116658.1627269935",
+    "usd": "167302905.7807291"
+   },
+   "converted_last": {
+    "btc": "0.001267796535306039",
+    "eth": "0.04208219240044209",
+    "usd": "60.351311092512"
+   },
+   "last_traded": 1796758262,
+   "expired_at": null
+  },
+  {
+   "symbol": "XYZ:AAPL-USD",
+   "base": "XYZ:AAPL",
+   "target": "USDC",
+   "coin_id": null,
+   "target_coin_id": "usd-coin",
+   "rwa_id": "apple",
+   "trade_url": "https://app.hyperliquid.xyz/trade/xyz:AAPL",
+   "contract_type": "perpetual",
+   "last": 352.37,
+   "h24_percentage_change": 1.247,
+   "index": 352.7,
+   "index_basis_percentage": 0.094,
+   "bid_ask_spread": 2.8368794326215335e-05,
+   "funding_rate": 0.0,
+   "open_interest_usd": 57174171.83565998,
+   "h24_volume": 50414.584,
+   "converted_volume": {
+    "btc": "370.3769012951657",
+    "eth": "12293.98534144145",
+    "usd": "17631166.33391755"
+   },
+   "converted_last": {
+    "btc": "0.007398209213463651",
+    "eth": "0.2455700539239496",
+    "usd": "352.1792443307574"
+   },
+   "last_traded": 1796758262,
+   "expired_at": null
+  },
+  {
+   "symbol": "XYZ:NVDA-USD",
+   "base": "XYZ:NVDA",
+   "target": "USDC",
+   "coin_id": null,
+   "target_coin_id": "usd-coin",
+   "rwa_id": "nvidia",
+   "trade_url": "https://app.hyperliquid.xyz/trade/xyz:NVDA",
+   "contract_type": "perpetual",
+   "last": 131.52,
+   "h24_percentage_change": 1.536,
+   "index": 130.45,
+   "index_basis_percentage": -0.814,
+   "bid_ask_spread": 7.66342248449638e-05,
+   "funding_rate": 0.002,
+   "open_interest_usd": 188558234.16155,
+   "h24_volume": 2033053.7279999997,
+   "converted_volume": {
+    "btc": "5610.56398742479",
+    "eth": "186232.432901236",
+    "usd": "267081415.0219938"
+   },
+   "converted_last": {
+    "btc": "0.002761337445738114",
+    "eth": "0.0916575573745718",
+    "usd": "131.4488015846446"
+   },
+   "last_traded": 1796758262,
+   "expired_at": null
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "bitcoin": {
+  "usd": 47608,
+  "usd_24h_change": -0.07660569644487097,
+  "last_updated_at": 1796760001
+ },
+ "ethereum": {
+  "usd": 1433.77,
+  "usd_24h_change": -1.4156516007557216,
+  "last_updated_at": 1796760001
+ },
+ "solana": {
+  "usd": 60.12,
+  "usd_24h_change": 0.8866522731514013,
+  "last_updated_at": 1796759984
+ },
+ "hyperliquid": {
+  "usd": 59.57,
+  "usd_24h_change": 2.6789075913191343,
+  "last_updated_at": 1796759984
+ }
+}
