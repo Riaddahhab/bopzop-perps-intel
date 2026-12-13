@@ -4,7 +4,7 @@
 
 Built for the **CoinGecko API × Superteam Solana Hackathon** (track: Trading & Financial Markets) by [bopzop](https://bopzop.trade). This repository holds the open-source modules of the perps work bopzop built from 1 December 2026. The same modules run inside bopzop's private perps preview.
 
-- **Demo video (2 min):** [watch the demo](DEMO_VIDEO_URL)
+- **Demo video (2 min):** [watch the demo](https://youtu.be/Ikqn84-E4qU)
 - **Repository:** https://github.com/Riaddahhab/bopzop-perps-intel
 
 ![Funding & basis monitor](docs/screenshots/01-monitor-desktop.png)
