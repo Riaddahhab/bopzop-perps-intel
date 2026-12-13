@@ -2,7 +2,7 @@
 
 **Are the numbers right, and is the risk handled?** A funding & basis monitor, asset pages, a news desk and Solana deposit routes for Hyperliquid perpetuals. The CoinGecko API drives the data.
 
-Built for the **CoinGecko API × Superteam Solana Hackathon** (track: Trading & Financial Markets) by [bopzop](https://bopzop.trade). This repository holds the open-source modules of the perps work bopzop built from 1 December 2026. The same modules run inside bopzop's private perps preview.
+Built for the **CoinGecko API × Superteam Solana Hackathon** (track: Trading & Financial Markets) by [bopzop](https://bopzop.trade). This repository holds the open-source modules of the perps work bopzop built from 1 December 2026. The same modules run live inside bopzop: [bopzop.trade/perps](https://bopzop.trade/perps).
 
 - **Demo video (2 min):** [watch the demo](https://youtu.be/Ikqn84-E4qU)
 - **Repository:** https://github.com/Riaddahhab/bopzop-perps-intel
